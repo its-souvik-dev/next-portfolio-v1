@@ -16,6 +16,7 @@ import {
     Palette
 } from 'lucide-react';
 
+
 // Define your tech stack here
 const techCategories = [
     {
